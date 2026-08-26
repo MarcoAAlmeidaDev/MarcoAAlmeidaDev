@@ -2,7 +2,7 @@
 
 ### Software Engineer | Backend Developer | C# | .NET | ASP.NET Core | TypeScript | Node.js | PHP | Laravel | IA Aplicada
 
-Olá! Sou **Marco Almeida**, Software Engineer e Desenvolvedor Backend, com experiência no desenvolvimento de aplicações web, APIs, sistemas empresariais, plataformas SaaS e soluções sob medida.
+Olá! Sou **Marco Almeida**, Desenvolvedor Backend e Engenheiro de Software, com experiência no desenvolvimento de aplicações web, APIs, sistemas empresariais, plataformas SaaS e soluções sob medida.
 
 Minha principal atuação é transformar regras de negócio complexas em **soluções robustas, escaláveis e fáceis de manter**, participando de todo o ciclo de desenvolvimento — da arquitetura e modelagem de dados ao desenvolvimento, testes, deploy e sustentação em produção.
 
@@ -80,16 +80,7 @@ Utilizo **Inteligência Artificial Aplicada** no desenvolvimento de software par
 - Testes e documentação
 - Investigação e diagnóstico de falhas
 - Criação de soluções orientadas a IA
-
----
-
-## 📊 GitHub
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MarcoAAlmeidaDev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarcoAAlmeidaDev&layout=compact&langs_count=10&theme=tokyonight"/>
-</p>
-
+- 
 ---
 
 ## 📫 Onde me encontrar
