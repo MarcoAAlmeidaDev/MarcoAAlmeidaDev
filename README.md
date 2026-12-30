@@ -3,6 +3,7 @@
 *Employed Software Engineer · Brazil & Worldwide · Applied AI & Web*
 
 `C#` · `.NET` · `ASP.NET Core` · `TypeScript` · `Python`
+<br>
 `RabbitMQ` · `Kafka` · `Kubernetes` · `AWS` · `Azure` · `Terraform`
 
 <p>
