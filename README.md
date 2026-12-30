@@ -1,89 +1,38 @@
 # 👨‍💻 Marco Almeida
 
-### Software Engineer | Backend Developer | C# | .NET | ASP.NET Core | TypeScript | Node.js | PHP | Laravel | IA Aplicada
+### Employed Software Engineer | Specialist in C#, .NET, ASP.NET Core, TypeScript & Python | Business Applied AI, Web & Automation
 
-Olá! Sou **Marco Almeida**, Desenvolvedor Backend e Engenheiro de Software, com experiência no desenvolvimento de aplicações web, APIs, sistemas empresariais, plataformas SaaS e soluções sob medida.
+Software Engineer with **6 years of experience** building robust APIs, web systems, automations, and **Applied AI** solutions to solve real-world business problems.
 
-Minha principal atuação é transformar regras de negócio complexas em **soluções robustas, escaláveis e fáceis de manter**, participando de todo o ciclo de desenvolvimento — da arquitetura e modelagem de dados ao desenvolvimento, testes, deploy e sustentação em produção.
-
-Atualmente tenho foco em **Backend, C#/.NET, APIs, arquitetura de software e Inteligência Artificial Aplicada**, sem deixar de atuar no desenvolvimento Full Stack quando necessário.
-
-Tenho experiência com diferentes ecossistemas e arquiteturas, incluindo **ASP.NET Core, Entity Framework Core, Laravel, Node.js, NestJS, FastAPI, React, Next.js, microsserviços, Docker, Cloud e bancos relacionais**.
+I believe understanding the user's pain points is even more important than mastering the tool—a mindset I continuously deepen through business and engineering books. Acting as a Technical Lead in direct contact with clients, I translated complex needs into high-value deliveries, reducing **churn by up to 60%** across a base of **4,000+ active clients**.
 
 ---
 
-## 🚀 Tecnologias e Ferramentas
+## 🚀 Core Stack & Tools
 
-### 💻 Linguagens
-
+### 💻 Languages & Frameworks
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,ts,js,php,py,go" />
+  <img src="https://skillicons.dev" />
 </p>
 
-### ⚙️ Backend & Frameworks
+**C# · .NET · ASP.NET Core · TypeScript · Python**
 
+### ☁️ Messaging, Cloud & DevOps
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,nestjs,laravel,fastapi" />
+  <img src="https://skillicons.dev" />
 </p>
 
-**C# · .NET · ASP.NET Core · Entity Framework Core · LINQ · Node.js · NestJS · PHP · Laravel · Eloquent · Python · FastAPI · Golang**
+**RabbitMQ · Kafka · Kubernetes · AWS · Azure · Terraform**
 
-### 🎨 Frontend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
-</p>
-
-**React · Next.js · TypeScript · HTML5 · CSS3 · Tailwind CSS**
-
-### 🗄️ Bancos de Dados & Cache
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
-</p>
-
-**PostgreSQL · MySQL · SQL Server · Redis**
-
-### ☁️ Cloud, DevOps & Infraestrutura
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,linux,aws,azure,git,github" />
-</p>
-
-**Docker · Linux · AWS · Azure · CI/CD · Git · GitHub · Automação de Deploy · Monitoramento**
-
-### 🧠 Arquitetura & Engenharia de Software
-
-- Clean Architecture
-- Clean Code
-- SOLID
-- Design Patterns
-- APIs REST
-- GraphQL
-- Microsserviços
-- Domain-Driven Design
-- Dependency Injection
-- Autenticação e Autorização
-- Integração entre sistemas
-- Mensageria e processamento assíncrono
-- Cache e otimização de performance
-
-### 🤖 Inteligência Artificial
-
-Utilizo **Inteligência Artificial Aplicada** no desenvolvimento de software para:
-
-- Automação de processos
-- Integração de modelos de IA
-- APIs e serviços inteligentes
-- Análise de requisitos
-- Desenvolvimento e revisão de código
-- Testes e documentação
-- Investigação e diagnóstico de falhas
-- Criação de soluções orientadas a IA
-- 
 ---
 
-## 📫 Onde me encontrar
+## 🎮 Coming Soon: Open Source Game Projects
+
+In the near future, I will start releasing several **open-source game development projects** here on GitHub—combining software architecture, C#/.NET, and creative experimentation. Stay tuned!
+
+---
+
+## 📫 Where to find me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/marco-almeida-dev/">
@@ -98,5 +47,5 @@ Utilizo **Inteligência Artificial Aplicada** no desenvolvimento de software par
 ---
 
 <p align="center">
-  <i>Building software that solves real problems.</i>
+  <i>Fascinated by technology and solving real-world problems.</i>
 </p>
