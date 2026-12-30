@@ -1,51 +1,36 @@
-# 👨‍💻 Marco Almeida
+<div align="center">
 
-### Employed Software Engineer | Specialist in C#, .NET, ASP.NET Core, TypeScript & Python | Business Applied AI, Web & Automation
+*Employed Software Engineer · Brazil & Worldwide · Applied AI & Web*
 
-Software Engineer with **6 years of experience** building robust APIs, web systems, automations, and **Applied AI** solutions to solve real-world business problems.
+`C#` · `.NET` · `ASP.NET Core` · `TypeScript` · `Python`
+`RabbitMQ` · `Kafka` · `Kubernetes` · `AWS` · `Azure` · `Terraform`
 
-I believe understanding the user's pain points is even more important than mastering the tool—a mindset I continuously deepen through business and engineering books. Acting as a Technical Lead in direct contact with clients, I translated complex needs into high-value deliveries, reducing **churn by up to 60%** across a base of **4,000+ active clients**.
-
----
-
-## 🚀 Core Stack & Tools
-
-### 💻 Languages & Frameworks
-<p align="left">
-  <img src="https://skillicons.dev" />
-</p>
-
-**C# · .NET · ASP.NET Core · TypeScript · Python**
-
-### ☁️ Messaging, Cloud & DevOps
-<p align="left">
-  <img src="https://skillicons.dev" />
-</p>
-
-**RabbitMQ · Kafka · Kubernetes · AWS · Azure · Terraform**
-
----
-
-## 🎮 Coming Soon: Open Source Game Projects
-
-In the near future, I will start releasing several **open-source game development projects** here on GitHub—combining software architecture, C#/.NET, and creative experimentation. Stay tuned!
-
----
-
-## 📫 Where to find me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/marco-almeida-dev/">
-    <img src="https://img.shields.io/badge/LinkedIn-Marco%20Almeida-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<p>
+  <a href="https://linkedin.com">
+    <img src="https://shields.io" alt="LinkedIn" />
   </a>
-
-  <a href="https://www.instagram.com/ma.almeida_.dev/">
-    <img src="https://img.shields.io/badge/Instagram-@ma.almeida_.dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <a href="mailto:almeidaahr6@gmail.com">
+    <img src="https://shields.io" alt="Email" />
   </a>
 </p>
 
+</div>
+
 ---
 
-<p align="center">
-  <i>Fascinated by technology and solving real-world problems.</i>
-</p>
+### About me
+
+* **6+ years** of experience building robust APIs, web applications, automations, and **Business Applied AI** solutions.
+* Acted as a **Technical Lead** in direct contact with clients, translating complex business pain points into high-value deliveries—reducing **churn by up to 60%** across **4,000+ active clients**.
+* Driven by the belief that understanding the user's real problem matters even more than mastering the tool, continuously deepening business and engineering knowledge through reading.
+* Open to **Employed Software Engineer** and **Software Developer** roles in the Campinas area (Brazil), as well as **international remote positions** (open to relocation).
+
+### Projects
+
+* **Open Source Games (Coming Soon):** Currently preparing several open-source game development projects to be released here—combining C#/.NET, software architecture, and creative experimentation.
+
+<div align="center">
+
+*Fascinated by technology and solving real-world problems.*
+
+</div>
