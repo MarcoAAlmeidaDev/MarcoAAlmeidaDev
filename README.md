@@ -7,7 +7,7 @@
 `RabbitMQ` · `Kafka` · `Kubernetes` · `AWS` · `Azure` · `Terraform`
 
 <p>
-  <a href="https://linkedin.com">
+  <a href="https://linkedin.com" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
   </a>
   <a href="mailto:almeidaahr6@gmail.com">
